@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:29:53.692Z",
+  "fetchedAt": "2026-12-23T12:05:10.346Z",
   "datasets": {
     "permits": {
       "fields": {
@@ -85,11 +85,11 @@
     }
   },
   "files": {
-    "permits_recent": 3553,
+    "permits_recent": 3498,
     "zoning_recent": 381,
-    "co_recent": 561,
+    "co_recent": 555,
     "council_recent": 262,
-    "permits_daily_com": 176,
-    "permits_daily_res": 189
+    "permits_daily_com": 175,
+    "permits_daily_res": 188
   }
 }
